@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Instagram Story - Advanced</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="story-frame" id="storyFrame">
+    <!-- Progress bars -->
+    <div class="progress-wrap" id="progressWrap"></div>
+
+    <!-- Story header -->
+    <div class="story-header">
+      <div class="user-info">
+        <div class="avatar-ring">
+          <img src="https://i.pravatar.cc/150?img=12" alt="avatar" class="avatar">
+        </div>
+        <div class="user-details">
+          <div class="username">coderwithpride</div>
+          <div class="time-ago">2 saat əvvəl</div>
+        </div>
+      </div>
+      <div class="header-actions">
+        <button class="icon-btn" id="soundBtn">
+          <span class="sound-icon">🔊</span>
+        </button>
+        <button class="icon-btn" id="moreBtn">⋯</button>
+      </div>
+    </div>
+
+    <!-- Story content (image/video) -->
+    <div class="story-content" id="storyContent">
+      <div class="story-media" id="storyMedia">
+        <img src="./images/fotoqiz.jpg" alt="story" />
+      </div>
+
+      <!-- Pause indicator -->
+      <div class="pause-indicator" id="pauseIndicator">
+        <div class="pause-icon">
+          <span></span>
+          <span></span>
+        </div>
+      </div>
+
+      <!-- overlay text shown after all stories -->
+      <div class="final-message" id="finalMessage">
+        <div class="final-content">
+          <div class="checkmark">✓</div>
+          <h1>Bütün hekayələri gördün!</h1>
+          <p>Təşəkkürlər 🚀</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Story footer actions -->
+    <div class="story-footer">
+      <div class="action-buttons">
+        <button class="action-btn" id="likeBtn">
+          <span class="heart-icon">🤍</span>
+        </button>
+        <button class="action-btn" id="commentBtn">
+          <span>💬</span>
+        </button>
+        <button class="action-btn" id="shareBtn">
+          <span>📤</span>
+        </button>
+      </div>
+      <div class="message-input-wrap">
+        <input 
+          type="text" 
+          class="message-input" 
+          placeholder="coderwithpride üçün mesaj göndər..."
+          id="messageInput"
+        />
+        <button class="send-btn" id="sendBtn">
+          <span>➤</span>
+        </button>
+      </div>
+      <div class="view-count">
+        <span class="eye-icon">👁</span>
+        <span id="viewCount">1,234</span>
+      </div>
+    </div>
+
+    <!-- invisible clickable zones for prev/next -->
+    <div class="tap-zone left" id="prevZone"></div>
+    <div class="tap-zone right" id="nextZone"></div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
